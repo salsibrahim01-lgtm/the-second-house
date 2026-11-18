@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Second House · AI front desk for med spas</title>
+<meta name="description" content="The Second House builds an AI front desk for med spas that answers every call, books the visit and brings past clients back.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+<div class="container nav__row">
+<a class="wordmark" href="#main" aria-label="The Second House, home"><span class="wordmark__mark" aria-hidden="true"></span>The Second House</a>
+<nav aria-label="Main">
+<ul class="nav__links">
+<li><a href="#front-desk">Front desk</a></li>
+<li><a href="#reactivation">Reactivation</a></li>
+<li><a href="#about">About</a></li>
+<li><a class="btn btn--small" href="#contact">Book a free call</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="hero air" aria-labelledby="hero-title">
+<div class="container hero__grid">
+<div>
+<h1 id="hero-title" data-reveal>Every missed call is a client lost.</h1>
+<p class="lead" data-reveal style="--i:1">An AI front desk that answers, books and brings clients back.</p>
+<div class="hero__actions" data-reveal style="--i:2">
+<a class="btn" href="#contact">Book a free call</a>
+<a class="link" href="#front-desk">See how it works</a>
+</div>
+</div>
+<form class="stock calc" id="calc" aria-labelledby="calc-title" data-reveal style="--i:3" novalidate>
+<h2 class="calc__title" id="calc-title">What missed calls cost you</h2>
+<div class="calc__fields">
+<div class="field">
+<label for="missed">Calls you miss in a week</label>
+<input id="missed" name="missed" type="number" inputmode="numeric" min="0" step="1">
+</div>
+<div class="field">
+<label for="price">Your average visit, in dollars</label>
+<input id="price" name="price" type="number" inputmode="decimal" min="0" step="1">
+</div>
+<div class="field">
+<label for="rate">Of 10 callers, how many would book</label>
+<input id="rate" name="rate" type="number" inputmode="numeric" min="0" max="10" step="1">
+</div>
+</div>
+<div class="calc__out" aria-live="polite">
+<small>Left on the table each month</small>
+<output class="calc__sum" id="sum" for="missed price rate" data-empty>$0</output>
+<p class="calc__help" id="calc-help">Add your three numbers above.</p>
+</div>
+</form>
+</div>
+</section>
+<section class="problem" id="problem" aria-labelledby="problem-title">
+<div class="container problem__grid">
+<h2 class="visually-hidden" id="problem-title">The problem</h2>
+<p class="statement" data-reveal>About one call in four to a spa goes unanswered. Most of those callers never come back.</p>
+<p class="wall-label" data-reveal style="--i:1">Zenoti, from calls to salons, spas and med spas: 27% unanswered, and only 35% of those ever reconnected.</p>
+</div>
+</section>
+<section class="desk" id="front-desk" aria-labelledby="desk-title">
+<div class="container desk__grid">
+<div class="desk__text">
+<h2 id="desk-title">A front desk that never sleeps</h2>
+<p class="lead">Your name, your number, your calendar.</p>
+<ol class="duties ruled">
+<li><h3>Answers every call, day or night</h3></li>
+<li><h3>Texts back a missed call in a minute</h3></li>
+<li><h3>Books real times and takes a deposit</h3></li>
+<li><h3>Sends medical questions to your team</h3></li>
+</ol>
+</div>
+<figure class="stock thread" aria-label="An example text conversation">
+<p class="thread__event">Missed call, 9:42 pm</p>
+<p class="msg msg--out">Hi, it’s <span class="fill" data-fill="spa-name">your spa</span>. Sorry we missed you. Shall we book you in?</p>
+<p class="msg msg--in">Yes, a facial on Friday?</p>
+<p class="msg msg--out">Friday has 11:00 or 2:30. Which suits you?</p>
+<p class="msg msg--in">2:30 please</p>
+<p class="msg msg--out">Booked for Friday at 2:30. See you then.</p>
+<figcaption>An example conversation</figcaption>
+</figure>
+</div>
+</section>
+<section class="offer air" id="offer" aria-labelledby="offer-title">
+<div class="container offer__grid">
+<div class="stock price">
+<p class="price__name">Founding Client rate</p>
+<p class="price__sum"><span class="num">$997</span> <span class="price__per">a month</span></p>
+<p class="price__note">Setup waived for our first three spas. After that, $1,497 a month.</p>
+<a class="btn" href="#contact">Claim a founding spot</a>
+<a class="link price__audit" href="#contact">Or get a free missed call audit</a>
+</div>
+<div class="offer__text">
+<h2 id="offer-title">Fully done for you</h2>
+<ul class="included ruled">
+<li>Answers calls, texts and Instagram DMs, 24/7</li>
+<li>Texts back every missed call within a minute</li>
+<li>Books real times and holds them with a deposit</li>
+<li>Brings back past clients in your first week</li>
+<li>Asks every client for a review after their visit</li>
+<li>A monthly report on booked treatments, not clicks</li>
+</ul>
+</div>
+</div>
+</section>
+<section class="promises" id="promises" aria-labelledby="promises-title">
+<div class="container">
+<h2 id="promises-title">Four promises, in writing</h2>
+<ol class="promise-list ruled">
+<li><span class="promise__n num" aria-hidden="true">1</span><h3>Live in seven days</h3><p>We build it, train it on your menu and test every call.</p></li>
+<li><span class="promise__n num" aria-hidden="true">2</span><h3>Ten booked visits in 30 days</h3><p>Or you pay no monthly fee until we get there.</p></li>
+<li><span class="promise__n num" aria-hidden="true">3</span><h3>Month to month</h3><p>Leave any time with 30 days’ notice.</p></li>
+<li><span class="promise__n num" aria-hidden="true">4</span><h3>You keep everything</h3><p>Your number, your client list, your accounts.</p></li>
+</ol>
+</div>
+</section>
+<section class="react" id="reactivation" aria-labelledby="react-title">
+<div class="container">
+<div class="react__head">
+<h2 id="react-title">Bring back the clients you already have</h2>
+<p class="lead">Three messages, sent from your own booking system.</p>
+</div>
+<ol class="react__cards">
+<li class="stock note"><p class="note__day">Day one</p><p class="note__msg">We miss you. Your next visit is waiting.</p></li>
+<li class="stock note"><p class="note__day">Day four</p><p class="note__msg">A welcome back gift is on your account.</p></li>
+<li class="stock note"><p class="note__day">Day ten</p><p class="note__msg">Your gift ends this week. Reply to book.</p></li>
+</ol>
+<div class="react__foot">
+<p>From $500 a campaign, or $50 for each client who books.</p>
+<a class="link" href="#contact">Ask about reactivation</a>
+</div>
+</div>
+</section>
+<section class="faq" id="faq" aria-labelledby="faq-title">
+<div class="container faq__grid">
+<h2 id="faq-title">Good questions</h2>
+<div class="faq__list ruled">
+<details><summary>Is it safe for a med spa?</summary><p>It never gives medical advice. Health questions go to your team.</p></details>
+<details><summary>Will clients know it’s AI?</summary><p>Yes. It says it’s your spa’s assistant, and a person is one reply away.</p></details>
+<details><summary>What if it doesn’t work?</summary><p>No monthly fee until we book ten visits, and you can leave any time.</p></details>
+<details><summary>How fast is it?</summary><p>Live in seven days, with reactivation running in week one.</p></details>
+</div>
+</div>
+</section>
+<section class="contact air" id="contact" aria-labelledby="contact-title">
+<div class="container contact__grid">
+<div>
+<h2 id="contact-title">Book a free call</h2>
+<p class="lead">Fifteen minutes. We’ll start with your free missed call audit.</p>
+<p class="contact__mail">Or write to <span class="fill" data-fill="email">email to be added</span></p>
+</div>
+<form class="stock enquiry" data-endpoint="" novalidate aria-labelledby="contact-title">
+<div class="field"><label for="c-name">Your name</label><input id="c-name" name="name" autocomplete="name" required></div>
+<div class="field"><label for="c-spa">Your spa</label><input id="c-spa" name="spa" autocomplete="organization" required></div>
+<div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
+<button class="btn" type="submit">Request my free call</button>
+<p class="enquiry__consent">By sending this you agree to our <a class="link" href="privacy.html">privacy policy</a>.</p>
+<p class="enquiry__help" id="c-help" aria-live="polite"></p>
+</form>
+</div>
+</section>
+</main>
+<footer class="footer" id="about" aria-labelledby="about-title">
+<div class="container footer__grid">
+<div class="footer__letter">
+<h2 class="visually-hidden" id="about-title">About</h2>
+<p class="footer__close">I studied psychology and data at UC Davis, then marketing at Birkbeck. Both taught me one thing: the best client is the one who comes back.</p>
+<p class="footer__sign">Until the second visit, Sali</p>
+</div>
+<nav class="footer__links" aria-label="Footer">
+<a href="#front-desk">Front desk</a>
+<a href="#offer">Pricing</a>
+<a href="#reactivation">Reactivation</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+<a href="privacy.html">Privacy</a>
+</nav>
+<p class="footer__legal">© 2026 The Second House</p>
+</div>
+</footer>
+<script>
+(() => {
+const f = document.getElementById('calc'), sum = document.getElementById('sum'), help = document.getElementById('calc-help');
+const money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+const read = (id) => { const el = f.elements[id]; const v = el.value.trim(); return v === '' ? null : Number(v); };
+f.addEventListener('input', () => {
+const m = read('missed'), p = read('price'), r = read('rate');
+const rate = f.elements.rate;
+const badRate = r !== null && (r < 0 || r > 10);
+rate.setAttribute('aria-invalid', String(badRate));
+if (badRate) { help.textContent = 'Use a number from 0 to 10.'; return; }
+if (m === null || p === null || r === null) { sum.textContent = '$0'; sum.setAttribute('data-empty', ''); help.textContent = 'Add your three numbers above.'; return; }
+const monthly = m * (r / 10) * p * 52 / 12;
+sum.textContent = money.format(monthly); sum.removeAttribute('data-empty');
+help.textContent = 'Your numbers, worked out over an average month.';
+});
+f.addEventListener('submit', (e) => e.preventDefault());
+document.querySelectorAll('form[data-endpoint]').forEach((form) => {
+const help = form.querySelector('[aria-live]');
+form.addEventListener('submit', (e) => {
+e.preventDefault();
+const bad = [...form.querySelectorAll('input')].find((i) => !i.checkValidity());
+form.querySelectorAll('input').forEach((i) => i.setAttribute('aria-invalid', String(!i.checkValidity())));
+if (bad) { bad.setAttribute('aria-describedby', help.id); help.textContent = bad.type === 'email' ? 'That email looks incomplete. Write it as name@example.com.' : 'Please fill in every field.'; bad.focus(); return; }
+if (!form.dataset.endpoint) { help.textContent = 'Nothing was sent: this form is not connected yet.'; return; }
+fetch(form.dataset.endpoint, { method: 'POST', body: new FormData(form) })
+.then((r) => { help.textContent = r.ok ? 'Thank you. We’ll be in touch within a day.' : 'That did not go through. Try again in a minute.'; })
+.catch(() => { help.textContent = 'That did not go through. Try again in a minute.'; });
+});
+});
+const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
+document.querySelectorAll('[data-reveal]').forEach((el) => io.observe(el));
+})();
+</script>
+</body>
+</html>
