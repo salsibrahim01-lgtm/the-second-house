@@ -8,6 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -15,8 +17,9 @@
 <header class="nav">
 <div class="container nav__row">
 <a class="wordmark" href="#main" aria-label="The Second House, home"><span class="wordmark__mark" aria-hidden="true"></span>The Second House</a>
-<nav aria-label="Main">
-<ul class="nav__links">
+<nav class="site-nav" aria-label="Main">
+<button class="nav__toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+<ul class="nav__links" id="site-menu">
 <li><a href="#front-desk">Front desk</a></li>
 <li><a href="#reactivation">Reactivation</a></li>
 <li><a href="#about">About</a></li>
@@ -81,7 +84,7 @@
 </div>
 <figure class="stock thread" aria-label="An example text conversation">
 <p class="thread__event">Missed call, 9:42 pm</p>
-<p class="msg msg--out">Hi, it’s <span class="fill" data-fill="spa-name">your spa</span>. Sorry we missed you. Shall we book you in?</p>
+<p class="msg msg--out">Hi, it’s <span class="fill" data-fill="spa-name">your spa</span>. Sorry we missed you. Shall we book?</p>
 <p class="msg msg--in">Yes, a facial on Friday?</p>
 <p class="msg msg--out">Friday has 11:00 or 2:30. Which suits you?</p>
 <p class="msg msg--in">2:30 please</p>
@@ -106,7 +109,7 @@
 <li>Texts back every missed call within a minute</li>
 <li>Books real times and holds them with a deposit</li>
 <li>Brings back past clients in your first week</li>
-<li>Asks every client for a review after their visit</li>
+<li>Asks for a review after each visit</li>
 <li>A monthly report on booked treatments, not clicks</li>
 </ul>
 </div>
@@ -219,6 +222,29 @@ fetch(form.dataset.endpoint, { method: 'POST', body: new FormData(form) })
 });
 const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
 document.querySelectorAll('[data-reveal]').forEach((el) => io.observe(el));
+})();
+</script>
+<script>
+(() => {
+const header = document.querySelector('.nav');
+const btn = document.querySelector('.nav__toggle');
+const menu = document.getElementById('site-menu');
+if (!header || !btn || !menu) return;
+const setOpen = (open) => {
+header.classList.toggle('is-open', open);
+btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+btn.textContent = open ? 'Close' : 'Menu';
+};
+btn.addEventListener('click', () => setOpen(btn.getAttribute('aria-expanded') !== 'true'));
+menu.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
+document.addEventListener('keydown', (e) => {
+if (e.key === 'Escape' && header.classList.contains('is-open')) { setOpen(false); btn.focus(); }
+});
+document.addEventListener('click', (e) => {
+if (header.classList.contains('is-open') && !header.contains(e.target)) setOpen(false);
+});
+const wide = window.matchMedia('(min-width: 60.01rem)');
+wide.addEventListener('change', () => { if (wide.matches) setOpen(false); });
 })();
 </script>
 </body>
